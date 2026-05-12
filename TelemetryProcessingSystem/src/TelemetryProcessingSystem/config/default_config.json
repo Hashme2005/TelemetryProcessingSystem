@@ -1,0 +1,16 @@
+{
+  "defaultTelemetryRate": 1000,
+  "maxTelemetryDataPoints": 500,
+  "logLevel": "INFO",
+  "outputFormat": "JSON",
+  "enableCompression": true,
+  "compressionLevel": 5,
+  "dataSource": {
+    "type": "sensor",
+    "uri": "http://localhost:8080/sensor-data"
+  },
+  "retryPolicy": {
+    "maxRetries": 3,
+    "retryDelay": 2000
+  }
+}

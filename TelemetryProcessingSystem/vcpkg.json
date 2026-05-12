@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "dependencies": {
+    "boost": {
+      "version": "1.76.0"
+    },
+    "nlohmann_json": {
+      "version": "3.10.5"
+    }
+  }
+}
